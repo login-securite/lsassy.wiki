@@ -8,5 +8,5 @@
 
 # CrackMapExec Module
   * [Installation](https://github.com/Hackndo/lsassy/wiki/CME-Installation)
-  * [Basic Usage](https://github.com/Hackndo/lsassy/wiki/CME-Advanced-Usage)
+  * [Basic Usage](https://github.com/Hackndo/lsassy/wiki/CME-Basic-Usage)
   * [Advanced Usage](https://github.com/Hackndo/lsassy/wiki/CME-Advanced-Usage)
