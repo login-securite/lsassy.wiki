@@ -1,3 +1,1 @@
-Blog : [hackndo](https://en.hackndo.com)
-
-Twitter : [hackanddo](https://twitter.com/hackanddo)
+[https://en.hackndo.com](https://en.hackndo.com) | [@hackanddo](https://twitter.com/hackanddo)
