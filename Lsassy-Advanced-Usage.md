@@ -68,7 +68,6 @@ Dumping methods (`-m` or `--method`)
 * **2**: Procdump method, stop on success (Requires --procdump)
 * **3**: comsvcs.dll + Powershell method, stop on success
 * **4**: comsvcs.dll + cmd.exe method
-* **4**: comsvcs.dll + cmd.exe method
 * **5**: dumpert method (Requires --dumpert)
 
 ### comsvcs.dll method
