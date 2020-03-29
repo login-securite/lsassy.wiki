@@ -9,6 +9,14 @@ lsassy [-d domain] -u user -H [LM:]NT targets
 
 By default, lsassy will try to dump lsass remotely using `comsvcs.dll` method, either via WMI or via a remote scheduled task.
 
+## Kerberos
+
+**lsassy** can authenticate with Kerberos. It requires a valid TGT in `KRB5CCNAME` environment variable. See [advanced usage](../Lsassy-Advanced-Usage#kerberos) for more details.
+
+```bash
+lsassy -k targets
+```
+
 ## Examples
 
 ```bash
